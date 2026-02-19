@@ -9,7 +9,7 @@ from datetime import datetime
 model = whisper.load_model("base")  # yoki tiny, small, medium
 
 # Telegram Bot Token
-TOKEN = "8282703194:AAFrkhhXZbgrvG5lDYOP-E7dA41CgVmpYGI"
+TOKEN = ""
 
 # Faylni .txtga saqlovchi funksiya
 def save_to_txt(text, user_id):
@@ -54,6 +54,7 @@ app.add_handler(MessageHandler(filters.AUDIO | filters.VOICE, handle_audio))
 
 print("🤖 Bot ishlayapti...")
 app.run_polling()
+
 
 
 
